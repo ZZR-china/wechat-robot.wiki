@@ -2,7 +2,7 @@
 
 1.获取默认日结的列表
 
->GET http://localhost:9023/reports/class/list
+>GET http://test.foowala.com/pos/reports/class/list
 
 ###请求参数
 
@@ -17,7 +17,7 @@
 {
   "status": 1,
   "errorcode": 200,
-  "msg": "获取员工结班list by time success",
+  "msg": "success",
   "count": 0,
   "data": {
       "date": "2016-12-19",
